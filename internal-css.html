@@ -5,23 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CSS Practice | Internal CSS</title>
     <!-- 
+      This creates internal styling for the internal-css page.
+
+      This allows us to style the body, any h1 tag on the page, any section
+      on the page and any p tag on the page.
     -->
     <style>
+      /**
+       * This styles the body to have a slight blue tint to a typical
+       * white background and sets the default text colour as a 
+       * slate grey.
+       */
       body {
         background-color: #e2e8f0;
         color: #334155;
       }
 
+      /** 
+       * This styles every main heading on the page to have a text
+       * colour of navy blue, centers its text, and sets the size of
+       * its font to 40 pixels.
+       */
       h1 {
         color: #1e3a5f;
         text-align: center;
         font-size: 40px;
       }
 
-      section {
+      /**
+       * This styles every section and every footer on the page to have
+       * a background colour of pure white.
+       */
+      section,
+      footer {
         background-color: #ffffff;
       }
 
+      /**
+       * This styles every paragraph on the page to have its font size
+       * set to 24 pixels. 
+       */
       p {
         font-size: 24px;
       }
