@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Practice | Testing Cascading</title>
+    <!-- REMEMBER! External CSS comes before internal CSS! -->
+    <link rel="stylesheet" type="text/css" href="styles/base.css" />
+    <!-- REMEMBER! Internal CSS must be under your link to your external CSS! -->
+    <!-- Everything in internal CSS overrides external CSS styling. -->
+    <style>
+      /* This styling overrides the font colour applied in the external CSS. */
+      body {
+        color: #8834d0;
+      }
+
+      /**
+       * This styling overrides the text alignment of center applied in 
+       * the external CSS. 
+       */
+      h1 {
+        text-align: right;
+      }
+    </style>
+  </head>
+  <!--
+    This inline styling overrides the font colour applied in both
+    the external CSS and the internal CSS.
+    
+    This means inline styling overrides both external and internal styling.
+  -->
+  <body style="color: #220055">
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="nav-link">Inline CSS Practice</a></li>
+          <li>
+            <a href="internal-css.html" class="nav-link">
+              Internal CSS Practice
+            </a>
+          </li>
+          <li>
+            <a href="external-css.html" class="nav-link">
+              External CSS Practice
+            </a>
+          </li>
+          <li>
+            <a href="classes-and-ids.html" class="nav-link">
+              Classes and IDs Practice
+            </a>
+          </li>
+          <li>
+            <a href="classes-and-ids.html" class="nav-link">
+              Testing Cascading
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <h1>Testing Cascading in CSS</h1>
+    </header>
+    <main>
+      <section>
+        <p>This page shows the effects of adding external CSS to HTML tags.</p>
+      </section>
+    </main>
+    <footer>
+      <p>&#169;2026-2027 Mr. Hardman</p>
+    </footer>
+  </body>
+</html>
